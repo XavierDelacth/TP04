@@ -1,0 +1,22 @@
+# TP02 - Mineração de Dados (ISPTEC) | Python 3.11+
+jupyterlab
+pandas
+numpy
+matplotlib
+seaborn
+requests
+beautifulsoup4
+lxml
+trafilatura
+scikit-learn
+nltk
+spacy
+wordcloud
+faster-whisper
+opencv-python
+moviepy
+sqlalchemy
+pyarrow
+google-api-python-client
+python-dotenv
+tqdm
