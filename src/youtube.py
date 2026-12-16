@@ -19,10 +19,10 @@ def carregar_chave_api(env_path: str | Path | None = None) -> str:
     A chave NÃO deve ser impressa nem escrita em ficheiros/logs.
     """
     if env_path is not None:
-        load_dotenv(dotenv_path=env_path)
+        load_dotenv(dotenv_path=env_path, override=False)
     else:
         # procura .env a partir da raiz do projecto/cwd
-        load_dotenv()
+        load_dotenv(override=False)
     chave = os.getenv("YOUTUBE_API_KEY", "").strip()
     if not chave:
         raise RuntimeError(

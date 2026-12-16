@@ -17,6 +17,7 @@ As aplicações de transporte por aplicação têm vindo a ganhar espaço em Lua
 - **Período de recolha (protocolo):** 1 de abril de 2022 a 15 de dezembro de 2026 (*assunção, ajustável*).
   - Justificação: o início cobre a fase de chegada/expansão pública da Yango em Angola (abril de 2022) e o período de operação/expansão da Heetch.
 - **Fora do âmbito (trabalho futuro):** Bolt, Tupuca e T'Leva. Registos brutos já recolhidos fora do âmbito podem ser mantidos em `data/raw/`, mas devem ser marcados como excluídos (`included: false`).
+- **Natureza da comparação:** a Heetch tem menor presença digital/cobertura mediática do que a Yango em Luanda, pelo que a comparação entre as duas apps é **exploratória** e os resultados não devem ser generalizados.
 
 ## 4. Fontes de dados (protocolo)
 
