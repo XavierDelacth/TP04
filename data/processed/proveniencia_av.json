@@ -1,0 +1,27 @@
+{
+  "fontes": {
+    "audio_proprio": {
+      "source": "audio_transcript",
+      "tipo": "audio",
+      "ficheiro": "data/raw/audio_proprio.aac",
+      "duracao_segundos": 244.63,
+      "formato": "aac",
+      "idioma": "pt",
+      "is_leitura_roteiro": true,
+      "condicoes_uso": "gravação própria, consentimento próprio",
+      "ferramentas": {
+        "ffmpeg": "ffmpeg 8.1.2-essentials (ffmpeg.exe, Chocolatey)",
+        "faster-whisper": "1.2.1"
+      },
+      "versoes": {
+        "faster_whisper": "1.2.1"
+      }
+    },
+    "video_excerto_nao_utilizado": {
+      "id_video": "[PREENCHER]",
+      "intervalo": "00:01:00-00:04:00",
+      "estado": "descarregado, não analisado",
+      "condicoes": "uso autorizado pelo professor; data e meio: [PREENCHER]"
+    }
+  }
+}

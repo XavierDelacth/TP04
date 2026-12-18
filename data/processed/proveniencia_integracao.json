@@ -1,0 +1,17 @@
+{
+  "web": {
+    "metodo": "requests + BeautifulSoup/trafilatura",
+    "licenca": "páginas públicas permitidas; uso académico",
+    "ficheiro": "data/raw/web_raw.jsonl"
+  },
+  "youtube_comment": {
+    "metodo": "YouTube Data API v3",
+    "licenca": "dados públicos sujeitos aos termos da plataforma",
+    "ficheiro": "data/raw/youtube_comments_raw.jsonl"
+  },
+  "audio_transcript": {
+    "metodo": "gravação própria + faster-whisper",
+    "licenca": "gravação própria",
+    "ficheiro": "data/processed/transcricao_audio_proprio.csv"
+  }
+}

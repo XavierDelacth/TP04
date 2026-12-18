@@ -1,0 +1,982 @@
+indice_a,indice_b,similaridade_cosseno,texto_a,texto_b
+6,87,0.8534,Muito bom. Grande empreendedor IVAN MuGIMBO!,Grande Ivan Mugimbo ❤
+12,85,1.0,top,Uau!!! TOP 👏🏽👏🏽👏🏽👏🏽
+12,120,1.0,top,Top 🎉🎉🎉🎉🎉🎉🎉🎉
+12,670,1.0,top,Top
+12,692,1.0,top,Top
+12,935,1.0,top,Top.
+51,58,1.0,Muito Obrigado,Muito Obrigado
+51,71,1.0,Muito Obrigado,Muito Obrigado
+51,104,1.0,Muito Obrigado,Muito Obrigado
+51,111,1.0,Muito Obrigado,Muito Obrigado
+51,113,1.0,Muito Obrigado,Muito Obrigado
+51,131,1.0,Muito Obrigado,Muito Obrigado
+51,138,1.0,Muito Obrigado,Muito Obrigado
+51,142,1.0,Muito Obrigado,Muito Obrigado
+51,164,1.0,Muito Obrigado,Muito obrigado
+51,197,1.0,Muito Obrigado,Muito Obrigado
+51,207,1.0,Muito Obrigado,muito obrigado!
+51,211,1.0,Muito Obrigado,muito obrigado!
+51,779,1.0,Muito Obrigado,Muito obrigado!!
+51,802,1.0,Muito Obrigado,Muito obrigado
+51,809,1.0,Muito Obrigado,Muito obrigado
+51,815,1.0,Muito Obrigado,Muito obrigado!
+51,817,1.0,Muito Obrigado,Muito obrigado
+51,819,1.0,Muito Obrigado,Muito obrigado
+51,832,1.0,Muito Obrigado,Muito obrigado
+51,847,1.0,Muito Obrigado,Muito obrigado
+51,849,1.0,Muito Obrigado,Muito obrigado
+51,855,1.0,Muito Obrigado,Muito obrigado
+51,857,1.0,Muito Obrigado,Muito obrigado
+51,859,1.0,Muito Obrigado,Muito obrigado
+51,874,1.0,Muito Obrigado,Muito obrigado
+51,889,1.0,Muito Obrigado,Muito obrigado
+51,893,1.0,Muito Obrigado,Muito obrigado!
+51,897,1.0,Muito Obrigado,Muito obrigado
+56,60,1.0,Vamos juntos,Vamos juntos
+56,62,1.0,Vamos juntos,Vamos juntos
+56,69,1.0,Vamos juntos,Vamos juntos
+56,73,1.0,Vamos juntos,Vamos juntos
+56,75,1.0,Vamos juntos,Vamos juntos
+56,82,1.0,Vamos juntos,Vamos juntos
+56,86,1.0,Vamos juntos,Vamos juntos
+56,90,1.0,Vamos juntos,Vamos juntos
+56,92,1.0,Vamos juntos,Vamos juntos
+56,94,1.0,Vamos juntos,Vamos juntos
+56,96,1.0,Vamos juntos,Vamos juntos
+56,99,1.0,Vamos juntos,Vamos juntos
+56,102,1.0,Vamos juntos,Vamos juntos
+56,116,1.0,Vamos juntos,Vamos juntos
+56,121,1.0,Vamos juntos,Vamos juntos
+56,123,1.0,Vamos juntos,Vamos juntos
+56,136,1.0,Vamos juntos,Vamos juntos
+56,140,1.0,Vamos juntos,Vamos juntos
+56,148,1.0,Vamos juntos,Vamos juntos
+56,153,1.0,Vamos juntos,Vamos juntos...
+56,154,1.0,Vamos juntos,Vamos juntos
+56,158,1.0,Vamos juntos,Vamos juntos
+56,162,1.0,Vamos juntos,Vamos juntos
+56,166,1.0,Vamos juntos,Vamos juntos
+56,168,1.0,Vamos juntos,Vamos juntos
+56,184,1.0,Vamos juntos,Vamos juntos
+56,199,1.0,Vamos juntos,Vamos juntos
+56,201,1.0,Vamos juntos,Vamos juntos
+56,527,1.0,Vamos juntos,Vamos juntos
+58,71,1.0,Muito Obrigado,Muito Obrigado
+58,104,1.0,Muito Obrigado,Muito Obrigado
+58,111,1.0,Muito Obrigado,Muito Obrigado
+58,113,1.0,Muito Obrigado,Muito Obrigado
+58,131,1.0,Muito Obrigado,Muito Obrigado
+58,138,1.0,Muito Obrigado,Muito Obrigado
+58,142,1.0,Muito Obrigado,Muito Obrigado
+58,164,1.0,Muito Obrigado,Muito obrigado
+58,197,1.0,Muito Obrigado,Muito Obrigado
+58,207,1.0,Muito Obrigado,muito obrigado!
+58,211,1.0,Muito Obrigado,muito obrigado!
+58,779,1.0,Muito Obrigado,Muito obrigado!!
+58,802,1.0,Muito Obrigado,Muito obrigado
+58,809,1.0,Muito Obrigado,Muito obrigado
+58,815,1.0,Muito Obrigado,Muito obrigado!
+58,817,1.0,Muito Obrigado,Muito obrigado
+58,819,1.0,Muito Obrigado,Muito obrigado
+58,832,1.0,Muito Obrigado,Muito obrigado
+58,847,1.0,Muito Obrigado,Muito obrigado
+58,849,1.0,Muito Obrigado,Muito obrigado
+58,855,1.0,Muito Obrigado,Muito obrigado
+58,857,1.0,Muito Obrigado,Muito obrigado
+58,859,1.0,Muito Obrigado,Muito obrigado
+58,874,1.0,Muito Obrigado,Muito obrigado
+58,889,1.0,Muito Obrigado,Muito obrigado
+58,893,1.0,Muito Obrigado,Muito obrigado!
+58,897,1.0,Muito Obrigado,Muito obrigado
+60,62,1.0,Vamos juntos,Vamos juntos
+60,69,1.0,Vamos juntos,Vamos juntos
+60,73,1.0,Vamos juntos,Vamos juntos
+60,75,1.0,Vamos juntos,Vamos juntos
+60,82,1.0,Vamos juntos,Vamos juntos
+60,86,1.0,Vamos juntos,Vamos juntos
+60,90,1.0,Vamos juntos,Vamos juntos
+60,92,1.0,Vamos juntos,Vamos juntos
+60,94,1.0,Vamos juntos,Vamos juntos
+60,96,1.0,Vamos juntos,Vamos juntos
+60,99,1.0,Vamos juntos,Vamos juntos
+60,102,1.0,Vamos juntos,Vamos juntos
+60,116,1.0,Vamos juntos,Vamos juntos
+60,121,1.0,Vamos juntos,Vamos juntos
+60,123,1.0,Vamos juntos,Vamos juntos
+60,136,1.0,Vamos juntos,Vamos juntos
+60,140,1.0,Vamos juntos,Vamos juntos
+60,148,1.0,Vamos juntos,Vamos juntos
+60,153,1.0,Vamos juntos,Vamos juntos...
+60,154,1.0,Vamos juntos,Vamos juntos
+60,158,1.0,Vamos juntos,Vamos juntos
+60,162,1.0,Vamos juntos,Vamos juntos
+60,166,1.0,Vamos juntos,Vamos juntos
+60,168,1.0,Vamos juntos,Vamos juntos
+60,184,1.0,Vamos juntos,Vamos juntos
+60,199,1.0,Vamos juntos,Vamos juntos
+60,201,1.0,Vamos juntos,Vamos juntos
+60,527,1.0,Vamos juntos,Vamos juntos
+62,69,1.0,Vamos juntos,Vamos juntos
+62,73,1.0,Vamos juntos,Vamos juntos
+62,75,1.0,Vamos juntos,Vamos juntos
+62,82,1.0,Vamos juntos,Vamos juntos
+62,86,1.0,Vamos juntos,Vamos juntos
+62,90,1.0,Vamos juntos,Vamos juntos
+62,92,1.0,Vamos juntos,Vamos juntos
+62,94,1.0,Vamos juntos,Vamos juntos
+62,96,1.0,Vamos juntos,Vamos juntos
+62,99,1.0,Vamos juntos,Vamos juntos
+62,102,1.0,Vamos juntos,Vamos juntos
+62,116,1.0,Vamos juntos,Vamos juntos
+62,121,1.0,Vamos juntos,Vamos juntos
+62,123,1.0,Vamos juntos,Vamos juntos
+62,136,1.0,Vamos juntos,Vamos juntos
+62,140,1.0,Vamos juntos,Vamos juntos
+62,148,1.0,Vamos juntos,Vamos juntos
+62,153,1.0,Vamos juntos,Vamos juntos...
+62,154,1.0,Vamos juntos,Vamos juntos
+62,158,1.0,Vamos juntos,Vamos juntos
+62,162,1.0,Vamos juntos,Vamos juntos
+62,166,1.0,Vamos juntos,Vamos juntos
+62,168,1.0,Vamos juntos,Vamos juntos
+62,184,1.0,Vamos juntos,Vamos juntos
+62,199,1.0,Vamos juntos,Vamos juntos
+62,201,1.0,Vamos juntos,Vamos juntos
+62,527,1.0,Vamos juntos,Vamos juntos
+69,73,1.0,Vamos juntos,Vamos juntos
+69,75,1.0,Vamos juntos,Vamos juntos
+69,82,1.0,Vamos juntos,Vamos juntos
+69,86,1.0,Vamos juntos,Vamos juntos
+69,90,1.0,Vamos juntos,Vamos juntos
+69,92,1.0,Vamos juntos,Vamos juntos
+69,94,1.0,Vamos juntos,Vamos juntos
+69,96,1.0,Vamos juntos,Vamos juntos
+69,99,1.0,Vamos juntos,Vamos juntos
+69,102,1.0,Vamos juntos,Vamos juntos
+69,116,1.0,Vamos juntos,Vamos juntos
+69,121,1.0,Vamos juntos,Vamos juntos
+69,123,1.0,Vamos juntos,Vamos juntos
+69,136,1.0,Vamos juntos,Vamos juntos
+69,140,1.0,Vamos juntos,Vamos juntos
+69,148,1.0,Vamos juntos,Vamos juntos
+69,153,1.0,Vamos juntos,Vamos juntos...
+69,154,1.0,Vamos juntos,Vamos juntos
+69,158,1.0,Vamos juntos,Vamos juntos
+69,162,1.0,Vamos juntos,Vamos juntos
+69,166,1.0,Vamos juntos,Vamos juntos
+69,168,1.0,Vamos juntos,Vamos juntos
+69,184,1.0,Vamos juntos,Vamos juntos
+69,199,1.0,Vamos juntos,Vamos juntos
+69,201,1.0,Vamos juntos,Vamos juntos
+69,527,1.0,Vamos juntos,Vamos juntos
+71,104,1.0,Muito Obrigado,Muito Obrigado
+71,111,1.0,Muito Obrigado,Muito Obrigado
+71,113,1.0,Muito Obrigado,Muito Obrigado
+71,131,1.0,Muito Obrigado,Muito Obrigado
+71,138,1.0,Muito Obrigado,Muito Obrigado
+71,142,1.0,Muito Obrigado,Muito Obrigado
+71,164,1.0,Muito Obrigado,Muito obrigado
+71,197,1.0,Muito Obrigado,Muito Obrigado
+71,207,1.0,Muito Obrigado,muito obrigado!
+71,211,1.0,Muito Obrigado,muito obrigado!
+71,779,1.0,Muito Obrigado,Muito obrigado!!
+71,802,1.0,Muito Obrigado,Muito obrigado
+71,809,1.0,Muito Obrigado,Muito obrigado
+71,815,1.0,Muito Obrigado,Muito obrigado!
+71,817,1.0,Muito Obrigado,Muito obrigado
+71,819,1.0,Muito Obrigado,Muito obrigado
+71,832,1.0,Muito Obrigado,Muito obrigado
+71,847,1.0,Muito Obrigado,Muito obrigado
+71,849,1.0,Muito Obrigado,Muito obrigado
+71,855,1.0,Muito Obrigado,Muito obrigado
+71,857,1.0,Muito Obrigado,Muito obrigado
+71,859,1.0,Muito Obrigado,Muito obrigado
+71,874,1.0,Muito Obrigado,Muito obrigado
+71,889,1.0,Muito Obrigado,Muito obrigado
+71,893,1.0,Muito Obrigado,Muito obrigado!
+71,897,1.0,Muito Obrigado,Muito obrigado
+73,75,1.0,Vamos juntos,Vamos juntos
+73,82,1.0,Vamos juntos,Vamos juntos
+73,86,1.0,Vamos juntos,Vamos juntos
+73,90,1.0,Vamos juntos,Vamos juntos
+73,92,1.0,Vamos juntos,Vamos juntos
+73,94,1.0,Vamos juntos,Vamos juntos
+73,96,1.0,Vamos juntos,Vamos juntos
+73,99,1.0,Vamos juntos,Vamos juntos
+73,102,1.0,Vamos juntos,Vamos juntos
+73,116,1.0,Vamos juntos,Vamos juntos
+73,121,1.0,Vamos juntos,Vamos juntos
+73,123,1.0,Vamos juntos,Vamos juntos
+73,136,1.0,Vamos juntos,Vamos juntos
+73,140,1.0,Vamos juntos,Vamos juntos
+73,148,1.0,Vamos juntos,Vamos juntos
+73,153,1.0,Vamos juntos,Vamos juntos...
+73,154,1.0,Vamos juntos,Vamos juntos
+73,158,1.0,Vamos juntos,Vamos juntos
+73,162,1.0,Vamos juntos,Vamos juntos
+73,166,1.0,Vamos juntos,Vamos juntos
+73,168,1.0,Vamos juntos,Vamos juntos
+73,184,1.0,Vamos juntos,Vamos juntos
+73,199,1.0,Vamos juntos,Vamos juntos
+73,201,1.0,Vamos juntos,Vamos juntos
+73,527,1.0,Vamos juntos,Vamos juntos
+74,462,1.0,GOSTEI.,Gostei
+75,82,1.0,Vamos juntos,Vamos juntos
+75,86,1.0,Vamos juntos,Vamos juntos
+75,90,1.0,Vamos juntos,Vamos juntos
+75,92,1.0,Vamos juntos,Vamos juntos
+75,94,1.0,Vamos juntos,Vamos juntos
+75,96,1.0,Vamos juntos,Vamos juntos
+75,99,1.0,Vamos juntos,Vamos juntos
+75,102,1.0,Vamos juntos,Vamos juntos
+75,116,1.0,Vamos juntos,Vamos juntos
+75,121,1.0,Vamos juntos,Vamos juntos
+75,123,1.0,Vamos juntos,Vamos juntos
+75,136,1.0,Vamos juntos,Vamos juntos
+75,140,1.0,Vamos juntos,Vamos juntos
+75,148,1.0,Vamos juntos,Vamos juntos
+75,153,1.0,Vamos juntos,Vamos juntos...
+75,154,1.0,Vamos juntos,Vamos juntos
+75,158,1.0,Vamos juntos,Vamos juntos
+75,162,1.0,Vamos juntos,Vamos juntos
+75,166,1.0,Vamos juntos,Vamos juntos
+75,168,1.0,Vamos juntos,Vamos juntos
+75,184,1.0,Vamos juntos,Vamos juntos
+75,199,1.0,Vamos juntos,Vamos juntos
+75,201,1.0,Vamos juntos,Vamos juntos
+75,527,1.0,Vamos juntos,Vamos juntos
+82,86,1.0,Vamos juntos,Vamos juntos
+82,90,1.0,Vamos juntos,Vamos juntos
+82,92,1.0,Vamos juntos,Vamos juntos
+82,94,1.0,Vamos juntos,Vamos juntos
+82,96,1.0,Vamos juntos,Vamos juntos
+82,99,1.0,Vamos juntos,Vamos juntos
+82,102,1.0,Vamos juntos,Vamos juntos
+82,116,1.0,Vamos juntos,Vamos juntos
+82,121,1.0,Vamos juntos,Vamos juntos
+82,123,1.0,Vamos juntos,Vamos juntos
+82,136,1.0,Vamos juntos,Vamos juntos
+82,140,1.0,Vamos juntos,Vamos juntos
+82,148,1.0,Vamos juntos,Vamos juntos
+82,153,1.0,Vamos juntos,Vamos juntos...
+82,154,1.0,Vamos juntos,Vamos juntos
+82,158,1.0,Vamos juntos,Vamos juntos
+82,162,1.0,Vamos juntos,Vamos juntos
+82,166,1.0,Vamos juntos,Vamos juntos
+82,168,1.0,Vamos juntos,Vamos juntos
+82,184,1.0,Vamos juntos,Vamos juntos
+82,199,1.0,Vamos juntos,Vamos juntos
+82,201,1.0,Vamos juntos,Vamos juntos
+82,527,1.0,Vamos juntos,Vamos juntos
+84,165,1.0,Uauu muito bom,Muito bom🎉❤
+84,371,1.0,Uauu muito bom,Muito bom ☺️
+84,860,1.0,Uauu muito bom,Muito bom aspecto o hamburguer 👌
+84,884,1.0,Uauu muito bom,Muito bom
+85,120,1.0,Uau!!! TOP 👏🏽👏🏽👏🏽👏🏽,Top 🎉🎉🎉🎉🎉🎉🎉🎉
+85,670,1.0,Uau!!! TOP 👏🏽👏🏽👏🏽👏🏽,Top
+85,692,1.0,Uau!!! TOP 👏🏽👏🏽👏🏽👏🏽,Top
+85,935,1.0,Uau!!! TOP 👏🏽👏🏽👏🏽👏🏽,Top.
+86,90,1.0,Vamos juntos,Vamos juntos
+86,92,1.0,Vamos juntos,Vamos juntos
+86,94,1.0,Vamos juntos,Vamos juntos
+86,96,1.0,Vamos juntos,Vamos juntos
+86,99,1.0,Vamos juntos,Vamos juntos
+86,102,1.0,Vamos juntos,Vamos juntos
+86,116,1.0,Vamos juntos,Vamos juntos
+86,121,1.0,Vamos juntos,Vamos juntos
+86,123,1.0,Vamos juntos,Vamos juntos
+86,136,1.0,Vamos juntos,Vamos juntos
+86,140,1.0,Vamos juntos,Vamos juntos
+86,148,1.0,Vamos juntos,Vamos juntos
+86,153,1.0,Vamos juntos,Vamos juntos...
+86,154,1.0,Vamos juntos,Vamos juntos
+86,158,1.0,Vamos juntos,Vamos juntos
+86,162,1.0,Vamos juntos,Vamos juntos
+86,166,1.0,Vamos juntos,Vamos juntos
+86,168,1.0,Vamos juntos,Vamos juntos
+86,184,1.0,Vamos juntos,Vamos juntos
+86,199,1.0,Vamos juntos,Vamos juntos
+86,201,1.0,Vamos juntos,Vamos juntos
+86,527,1.0,Vamos juntos,Vamos juntos
+90,92,1.0,Vamos juntos,Vamos juntos
+90,94,1.0,Vamos juntos,Vamos juntos
+90,96,1.0,Vamos juntos,Vamos juntos
+90,99,1.0,Vamos juntos,Vamos juntos
+90,102,1.0,Vamos juntos,Vamos juntos
+90,116,1.0,Vamos juntos,Vamos juntos
+90,121,1.0,Vamos juntos,Vamos juntos
+90,123,1.0,Vamos juntos,Vamos juntos
+90,136,1.0,Vamos juntos,Vamos juntos
+90,140,1.0,Vamos juntos,Vamos juntos
+90,148,1.0,Vamos juntos,Vamos juntos
+90,153,1.0,Vamos juntos,Vamos juntos...
+90,154,1.0,Vamos juntos,Vamos juntos
+90,158,1.0,Vamos juntos,Vamos juntos
+90,162,1.0,Vamos juntos,Vamos juntos
+90,166,1.0,Vamos juntos,Vamos juntos
+90,168,1.0,Vamos juntos,Vamos juntos
+90,184,1.0,Vamos juntos,Vamos juntos
+90,199,1.0,Vamos juntos,Vamos juntos
+90,201,1.0,Vamos juntos,Vamos juntos
+90,527,1.0,Vamos juntos,Vamos juntos
+92,94,1.0,Vamos juntos,Vamos juntos
+92,96,1.0,Vamos juntos,Vamos juntos
+92,99,1.0,Vamos juntos,Vamos juntos
+92,102,1.0,Vamos juntos,Vamos juntos
+92,116,1.0,Vamos juntos,Vamos juntos
+92,121,1.0,Vamos juntos,Vamos juntos
+92,123,1.0,Vamos juntos,Vamos juntos
+92,136,1.0,Vamos juntos,Vamos juntos
+92,140,1.0,Vamos juntos,Vamos juntos
+92,148,1.0,Vamos juntos,Vamos juntos
+92,153,1.0,Vamos juntos,Vamos juntos...
+92,154,1.0,Vamos juntos,Vamos juntos
+92,158,1.0,Vamos juntos,Vamos juntos
+92,162,1.0,Vamos juntos,Vamos juntos
+92,166,1.0,Vamos juntos,Vamos juntos
+92,168,1.0,Vamos juntos,Vamos juntos
+92,184,1.0,Vamos juntos,Vamos juntos
+92,199,1.0,Vamos juntos,Vamos juntos
+92,201,1.0,Vamos juntos,Vamos juntos
+92,527,1.0,Vamos juntos,Vamos juntos
+94,96,1.0,Vamos juntos,Vamos juntos
+94,99,1.0,Vamos juntos,Vamos juntos
+94,102,1.0,Vamos juntos,Vamos juntos
+94,116,1.0,Vamos juntos,Vamos juntos
+94,121,1.0,Vamos juntos,Vamos juntos
+94,123,1.0,Vamos juntos,Vamos juntos
+94,136,1.0,Vamos juntos,Vamos juntos
+94,140,1.0,Vamos juntos,Vamos juntos
+94,148,1.0,Vamos juntos,Vamos juntos
+94,153,1.0,Vamos juntos,Vamos juntos...
+94,154,1.0,Vamos juntos,Vamos juntos
+94,158,1.0,Vamos juntos,Vamos juntos
+94,162,1.0,Vamos juntos,Vamos juntos
+94,166,1.0,Vamos juntos,Vamos juntos
+94,168,1.0,Vamos juntos,Vamos juntos
+94,184,1.0,Vamos juntos,Vamos juntos
+94,199,1.0,Vamos juntos,Vamos juntos
+94,201,1.0,Vamos juntos,Vamos juntos
+94,527,1.0,Vamos juntos,Vamos juntos
+96,99,1.0,Vamos juntos,Vamos juntos
+96,102,1.0,Vamos juntos,Vamos juntos
+96,116,1.0,Vamos juntos,Vamos juntos
+96,121,1.0,Vamos juntos,Vamos juntos
+96,123,1.0,Vamos juntos,Vamos juntos
+96,136,1.0,Vamos juntos,Vamos juntos
+96,140,1.0,Vamos juntos,Vamos juntos
+96,148,1.0,Vamos juntos,Vamos juntos
+96,153,1.0,Vamos juntos,Vamos juntos...
+96,154,1.0,Vamos juntos,Vamos juntos
+96,158,1.0,Vamos juntos,Vamos juntos
+96,162,1.0,Vamos juntos,Vamos juntos
+96,166,1.0,Vamos juntos,Vamos juntos
+96,168,1.0,Vamos juntos,Vamos juntos
+96,184,1.0,Vamos juntos,Vamos juntos
+96,199,1.0,Vamos juntos,Vamos juntos
+96,201,1.0,Vamos juntos,Vamos juntos
+96,527,1.0,Vamos juntos,Vamos juntos
+99,102,1.0,Vamos juntos,Vamos juntos
+99,116,1.0,Vamos juntos,Vamos juntos
+99,121,1.0,Vamos juntos,Vamos juntos
+99,123,1.0,Vamos juntos,Vamos juntos
+99,136,1.0,Vamos juntos,Vamos juntos
+99,140,1.0,Vamos juntos,Vamos juntos
+99,148,1.0,Vamos juntos,Vamos juntos
+99,153,1.0,Vamos juntos,Vamos juntos...
+99,154,1.0,Vamos juntos,Vamos juntos
+99,158,1.0,Vamos juntos,Vamos juntos
+99,162,1.0,Vamos juntos,Vamos juntos
+99,166,1.0,Vamos juntos,Vamos juntos
+99,168,1.0,Vamos juntos,Vamos juntos
+99,184,1.0,Vamos juntos,Vamos juntos
+99,199,1.0,Vamos juntos,Vamos juntos
+99,201,1.0,Vamos juntos,Vamos juntos
+99,527,1.0,Vamos juntos,Vamos juntos
+102,116,1.0,Vamos juntos,Vamos juntos
+102,121,1.0,Vamos juntos,Vamos juntos
+102,123,1.0,Vamos juntos,Vamos juntos
+102,136,1.0,Vamos juntos,Vamos juntos
+102,140,1.0,Vamos juntos,Vamos juntos
+102,148,1.0,Vamos juntos,Vamos juntos
+102,153,1.0,Vamos juntos,Vamos juntos...
+102,154,1.0,Vamos juntos,Vamos juntos
+102,158,1.0,Vamos juntos,Vamos juntos
+102,162,1.0,Vamos juntos,Vamos juntos
+102,166,1.0,Vamos juntos,Vamos juntos
+102,168,1.0,Vamos juntos,Vamos juntos
+102,184,1.0,Vamos juntos,Vamos juntos
+102,199,1.0,Vamos juntos,Vamos juntos
+102,201,1.0,Vamos juntos,Vamos juntos
+102,527,1.0,Vamos juntos,Vamos juntos
+104,111,1.0,Muito Obrigado,Muito Obrigado
+104,113,1.0,Muito Obrigado,Muito Obrigado
+104,131,1.0,Muito Obrigado,Muito Obrigado
+104,138,1.0,Muito Obrigado,Muito Obrigado
+104,142,1.0,Muito Obrigado,Muito Obrigado
+104,164,1.0,Muito Obrigado,Muito obrigado
+104,197,1.0,Muito Obrigado,Muito Obrigado
+104,207,1.0,Muito Obrigado,muito obrigado!
+104,211,1.0,Muito Obrigado,muito obrigado!
+104,779,1.0,Muito Obrigado,Muito obrigado!!
+104,802,1.0,Muito Obrigado,Muito obrigado
+104,809,1.0,Muito Obrigado,Muito obrigado
+104,815,1.0,Muito Obrigado,Muito obrigado!
+104,817,1.0,Muito Obrigado,Muito obrigado
+104,819,1.0,Muito Obrigado,Muito obrigado
+104,832,1.0,Muito Obrigado,Muito obrigado
+104,847,1.0,Muito Obrigado,Muito obrigado
+104,849,1.0,Muito Obrigado,Muito obrigado
+104,855,1.0,Muito Obrigado,Muito obrigado
+104,857,1.0,Muito Obrigado,Muito obrigado
+104,859,1.0,Muito Obrigado,Muito obrigado
+104,874,1.0,Muito Obrigado,Muito obrigado
+104,889,1.0,Muito Obrigado,Muito obrigado
+104,893,1.0,Muito Obrigado,Muito obrigado!
+104,897,1.0,Muito Obrigado,Muito obrigado
+111,113,1.0,Muito Obrigado,Muito Obrigado
+111,131,1.0,Muito Obrigado,Muito Obrigado
+111,138,1.0,Muito Obrigado,Muito Obrigado
+111,142,1.0,Muito Obrigado,Muito Obrigado
+111,164,1.0,Muito Obrigado,Muito obrigado
+111,197,1.0,Muito Obrigado,Muito Obrigado
+111,207,1.0,Muito Obrigado,muito obrigado!
+111,211,1.0,Muito Obrigado,muito obrigado!
+111,779,1.0,Muito Obrigado,Muito obrigado!!
+111,802,1.0,Muito Obrigado,Muito obrigado
+111,809,1.0,Muito Obrigado,Muito obrigado
+111,815,1.0,Muito Obrigado,Muito obrigado!
+111,817,1.0,Muito Obrigado,Muito obrigado
+111,819,1.0,Muito Obrigado,Muito obrigado
+111,832,1.0,Muito Obrigado,Muito obrigado
+111,847,1.0,Muito Obrigado,Muito obrigado
+111,849,1.0,Muito Obrigado,Muito obrigado
+111,855,1.0,Muito Obrigado,Muito obrigado
+111,857,1.0,Muito Obrigado,Muito obrigado
+111,859,1.0,Muito Obrigado,Muito obrigado
+111,874,1.0,Muito Obrigado,Muito obrigado
+111,889,1.0,Muito Obrigado,Muito obrigado
+111,893,1.0,Muito Obrigado,Muito obrigado!
+111,897,1.0,Muito Obrigado,Muito obrigado
+113,131,1.0,Muito Obrigado,Muito Obrigado
+113,138,1.0,Muito Obrigado,Muito Obrigado
+113,142,1.0,Muito Obrigado,Muito Obrigado
+113,164,1.0,Muito Obrigado,Muito obrigado
+113,197,1.0,Muito Obrigado,Muito Obrigado
+113,207,1.0,Muito Obrigado,muito obrigado!
+113,211,1.0,Muito Obrigado,muito obrigado!
+113,779,1.0,Muito Obrigado,Muito obrigado!!
+113,802,1.0,Muito Obrigado,Muito obrigado
+113,809,1.0,Muito Obrigado,Muito obrigado
+113,815,1.0,Muito Obrigado,Muito obrigado!
+113,817,1.0,Muito Obrigado,Muito obrigado
+113,819,1.0,Muito Obrigado,Muito obrigado
+113,832,1.0,Muito Obrigado,Muito obrigado
+113,847,1.0,Muito Obrigado,Muito obrigado
+113,849,1.0,Muito Obrigado,Muito obrigado
+113,855,1.0,Muito Obrigado,Muito obrigado
+113,857,1.0,Muito Obrigado,Muito obrigado
+113,859,1.0,Muito Obrigado,Muito obrigado
+113,874,1.0,Muito Obrigado,Muito obrigado
+113,889,1.0,Muito Obrigado,Muito obrigado
+113,893,1.0,Muito Obrigado,Muito obrigado!
+113,897,1.0,Muito Obrigado,Muito obrigado
+116,121,1.0,Vamos juntos,Vamos juntos
+116,123,1.0,Vamos juntos,Vamos juntos
+116,136,1.0,Vamos juntos,Vamos juntos
+116,140,1.0,Vamos juntos,Vamos juntos
+116,148,1.0,Vamos juntos,Vamos juntos
+116,153,1.0,Vamos juntos,Vamos juntos...
+116,154,1.0,Vamos juntos,Vamos juntos
+116,158,1.0,Vamos juntos,Vamos juntos
+116,162,1.0,Vamos juntos,Vamos juntos
+116,166,1.0,Vamos juntos,Vamos juntos
+116,168,1.0,Vamos juntos,Vamos juntos
+116,184,1.0,Vamos juntos,Vamos juntos
+116,199,1.0,Vamos juntos,Vamos juntos
+116,201,1.0,Vamos juntos,Vamos juntos
+116,527,1.0,Vamos juntos,Vamos juntos
+120,670,1.0,Top 🎉🎉🎉🎉🎉🎉🎉🎉,Top
+120,692,1.0,Top 🎉🎉🎉🎉🎉🎉🎉🎉,Top
+120,935,1.0,Top 🎉🎉🎉🎉🎉🎉🎉🎉,Top.
+121,123,1.0,Vamos juntos,Vamos juntos
+121,136,1.0,Vamos juntos,Vamos juntos
+121,140,1.0,Vamos juntos,Vamos juntos
+121,148,1.0,Vamos juntos,Vamos juntos
+121,153,1.0,Vamos juntos,Vamos juntos...
+121,154,1.0,Vamos juntos,Vamos juntos
+121,158,1.0,Vamos juntos,Vamos juntos
+121,162,1.0,Vamos juntos,Vamos juntos
+121,166,1.0,Vamos juntos,Vamos juntos
+121,168,1.0,Vamos juntos,Vamos juntos
+121,184,1.0,Vamos juntos,Vamos juntos
+121,199,1.0,Vamos juntos,Vamos juntos
+121,201,1.0,Vamos juntos,Vamos juntos
+121,527,1.0,Vamos juntos,Vamos juntos
+123,136,1.0,Vamos juntos,Vamos juntos
+123,140,1.0,Vamos juntos,Vamos juntos
+123,148,1.0,Vamos juntos,Vamos juntos
+123,153,1.0,Vamos juntos,Vamos juntos...
+123,154,1.0,Vamos juntos,Vamos juntos
+123,158,1.0,Vamos juntos,Vamos juntos
+123,162,1.0,Vamos juntos,Vamos juntos
+123,166,1.0,Vamos juntos,Vamos juntos
+123,168,1.0,Vamos juntos,Vamos juntos
+123,184,1.0,Vamos juntos,Vamos juntos
+123,199,1.0,Vamos juntos,Vamos juntos
+123,201,1.0,Vamos juntos,Vamos juntos
+123,527,1.0,Vamos juntos,Vamos juntos
+131,138,1.0,Muito Obrigado,Muito Obrigado
+131,142,1.0,Muito Obrigado,Muito Obrigado
+131,164,1.0,Muito Obrigado,Muito obrigado
+131,197,1.0,Muito Obrigado,Muito Obrigado
+131,207,1.0,Muito Obrigado,muito obrigado!
+131,211,1.0,Muito Obrigado,muito obrigado!
+131,779,1.0,Muito Obrigado,Muito obrigado!!
+131,802,1.0,Muito Obrigado,Muito obrigado
+131,809,1.0,Muito Obrigado,Muito obrigado
+131,815,1.0,Muito Obrigado,Muito obrigado!
+131,817,1.0,Muito Obrigado,Muito obrigado
+131,819,1.0,Muito Obrigado,Muito obrigado
+131,832,1.0,Muito Obrigado,Muito obrigado
+131,847,1.0,Muito Obrigado,Muito obrigado
+131,849,1.0,Muito Obrigado,Muito obrigado
+131,855,1.0,Muito Obrigado,Muito obrigado
+131,857,1.0,Muito Obrigado,Muito obrigado
+131,859,1.0,Muito Obrigado,Muito obrigado
+131,874,1.0,Muito Obrigado,Muito obrigado
+131,889,1.0,Muito Obrigado,Muito obrigado
+131,893,1.0,Muito Obrigado,Muito obrigado!
+131,897,1.0,Muito Obrigado,Muito obrigado
+133,205,0.8608,"Muito Obrigado, vamos juntos atingir o objectivo.",muito obrigado! Vamos juntos!
+136,140,1.0,Vamos juntos,Vamos juntos
+136,148,1.0,Vamos juntos,Vamos juntos
+136,153,1.0,Vamos juntos,Vamos juntos...
+136,154,1.0,Vamos juntos,Vamos juntos
+136,158,1.0,Vamos juntos,Vamos juntos
+136,162,1.0,Vamos juntos,Vamos juntos
+136,166,1.0,Vamos juntos,Vamos juntos
+136,168,1.0,Vamos juntos,Vamos juntos
+136,184,1.0,Vamos juntos,Vamos juntos
+136,199,1.0,Vamos juntos,Vamos juntos
+136,201,1.0,Vamos juntos,Vamos juntos
+136,527,1.0,Vamos juntos,Vamos juntos
+138,142,1.0,Muito Obrigado,Muito Obrigado
+138,164,1.0,Muito Obrigado,Muito obrigado
+138,197,1.0,Muito Obrigado,Muito Obrigado
+138,207,1.0,Muito Obrigado,muito obrigado!
+138,211,1.0,Muito Obrigado,muito obrigado!
+138,779,1.0,Muito Obrigado,Muito obrigado!!
+138,802,1.0,Muito Obrigado,Muito obrigado
+138,809,1.0,Muito Obrigado,Muito obrigado
+138,815,1.0,Muito Obrigado,Muito obrigado!
+138,817,1.0,Muito Obrigado,Muito obrigado
+138,819,1.0,Muito Obrigado,Muito obrigado
+138,832,1.0,Muito Obrigado,Muito obrigado
+138,847,1.0,Muito Obrigado,Muito obrigado
+138,849,1.0,Muito Obrigado,Muito obrigado
+138,855,1.0,Muito Obrigado,Muito obrigado
+138,857,1.0,Muito Obrigado,Muito obrigado
+138,859,1.0,Muito Obrigado,Muito obrigado
+138,874,1.0,Muito Obrigado,Muito obrigado
+138,889,1.0,Muito Obrigado,Muito obrigado
+138,893,1.0,Muito Obrigado,Muito obrigado!
+138,897,1.0,Muito Obrigado,Muito obrigado
+140,148,1.0,Vamos juntos,Vamos juntos
+140,153,1.0,Vamos juntos,Vamos juntos...
+140,154,1.0,Vamos juntos,Vamos juntos
+140,158,1.0,Vamos juntos,Vamos juntos
+140,162,1.0,Vamos juntos,Vamos juntos
+140,166,1.0,Vamos juntos,Vamos juntos
+140,168,1.0,Vamos juntos,Vamos juntos
+140,184,1.0,Vamos juntos,Vamos juntos
+140,199,1.0,Vamos juntos,Vamos juntos
+140,201,1.0,Vamos juntos,Vamos juntos
+140,527,1.0,Vamos juntos,Vamos juntos
+142,164,1.0,Muito Obrigado,Muito obrigado
+142,197,1.0,Muito Obrigado,Muito Obrigado
+142,207,1.0,Muito Obrigado,muito obrigado!
+142,211,1.0,Muito Obrigado,muito obrigado!
+142,779,1.0,Muito Obrigado,Muito obrigado!!
+142,802,1.0,Muito Obrigado,Muito obrigado
+142,809,1.0,Muito Obrigado,Muito obrigado
+142,815,1.0,Muito Obrigado,Muito obrigado!
+142,817,1.0,Muito Obrigado,Muito obrigado
+142,819,1.0,Muito Obrigado,Muito obrigado
+142,832,1.0,Muito Obrigado,Muito obrigado
+142,847,1.0,Muito Obrigado,Muito obrigado
+142,849,1.0,Muito Obrigado,Muito obrigado
+142,855,1.0,Muito Obrigado,Muito obrigado
+142,857,1.0,Muito Obrigado,Muito obrigado
+142,859,1.0,Muito Obrigado,Muito obrigado
+142,874,1.0,Muito Obrigado,Muito obrigado
+142,889,1.0,Muito Obrigado,Muito obrigado
+142,893,1.0,Muito Obrigado,Muito obrigado!
+142,897,1.0,Muito Obrigado,Muito obrigado
+148,153,1.0,Vamos juntos,Vamos juntos...
+148,154,1.0,Vamos juntos,Vamos juntos
+148,158,1.0,Vamos juntos,Vamos juntos
+148,162,1.0,Vamos juntos,Vamos juntos
+148,166,1.0,Vamos juntos,Vamos juntos
+148,168,1.0,Vamos juntos,Vamos juntos
+148,184,1.0,Vamos juntos,Vamos juntos
+148,199,1.0,Vamos juntos,Vamos juntos
+148,201,1.0,Vamos juntos,Vamos juntos
+148,527,1.0,Vamos juntos,Vamos juntos
+150,209,1.0,valeu Champ!,Valeu Champ
+151,170,1.0,"Muito Obrigado, Champ","Muito Obrigado, Champ"
+151,172,1.0,"Muito Obrigado, Champ","Muito Obrigado, Champ"
+151,174,1.0,"Muito Obrigado, Champ","Muito obrigado, Champ!"
+151,176,1.0,"Muito Obrigado, Champ",Muito obrigado Champ
+151,203,1.0,"Muito Obrigado, Champ","Muito Obrigado, Champ"
+153,154,1.0,Vamos juntos...,Vamos juntos
+153,158,1.0,Vamos juntos...,Vamos juntos
+153,162,1.0,Vamos juntos...,Vamos juntos
+153,166,1.0,Vamos juntos...,Vamos juntos
+153,168,1.0,Vamos juntos...,Vamos juntos
+153,184,1.0,Vamos juntos...,Vamos juntos
+153,199,1.0,Vamos juntos...,Vamos juntos
+153,201,1.0,Vamos juntos...,Vamos juntos
+153,527,1.0,Vamos juntos...,Vamos juntos
+154,158,1.0,Vamos juntos,Vamos juntos
+154,162,1.0,Vamos juntos,Vamos juntos
+154,166,1.0,Vamos juntos,Vamos juntos
+154,168,1.0,Vamos juntos,Vamos juntos
+154,184,1.0,Vamos juntos,Vamos juntos
+154,199,1.0,Vamos juntos,Vamos juntos
+154,201,1.0,Vamos juntos,Vamos juntos
+154,527,1.0,Vamos juntos,Vamos juntos
+158,162,1.0,Vamos juntos,Vamos juntos
+158,166,1.0,Vamos juntos,Vamos juntos
+158,168,1.0,Vamos juntos,Vamos juntos
+158,184,1.0,Vamos juntos,Vamos juntos
+158,199,1.0,Vamos juntos,Vamos juntos
+158,201,1.0,Vamos juntos,Vamos juntos
+158,527,1.0,Vamos juntos,Vamos juntos
+162,166,1.0,Vamos juntos,Vamos juntos
+162,168,1.0,Vamos juntos,Vamos juntos
+162,184,1.0,Vamos juntos,Vamos juntos
+162,199,1.0,Vamos juntos,Vamos juntos
+162,201,1.0,Vamos juntos,Vamos juntos
+162,527,1.0,Vamos juntos,Vamos juntos
+164,197,1.0,Muito obrigado,Muito Obrigado
+164,207,1.0,Muito obrigado,muito obrigado!
+164,211,1.0,Muito obrigado,muito obrigado!
+164,779,1.0,Muito obrigado,Muito obrigado!!
+164,802,1.0,Muito obrigado,Muito obrigado
+164,809,1.0,Muito obrigado,Muito obrigado
+164,815,1.0,Muito obrigado,Muito obrigado!
+164,817,1.0,Muito obrigado,Muito obrigado
+164,819,1.0,Muito obrigado,Muito obrigado
+164,832,1.0,Muito obrigado,Muito obrigado
+164,847,1.0,Muito obrigado,Muito obrigado
+164,849,1.0,Muito obrigado,Muito obrigado
+164,855,1.0,Muito obrigado,Muito obrigado
+164,857,1.0,Muito obrigado,Muito obrigado
+164,859,1.0,Muito obrigado,Muito obrigado
+164,874,1.0,Muito obrigado,Muito obrigado
+164,889,1.0,Muito obrigado,Muito obrigado
+164,893,1.0,Muito obrigado,Muito obrigado!
+164,897,1.0,Muito obrigado,Muito obrigado
+165,371,1.0,Muito bom🎉❤,Muito bom ☺️
+165,860,1.0,Muito bom🎉❤,Muito bom aspecto o hamburguer 👌
+165,884,1.0,Muito bom🎉❤,Muito bom
+166,168,1.0,Vamos juntos,Vamos juntos
+166,184,1.0,Vamos juntos,Vamos juntos
+166,199,1.0,Vamos juntos,Vamos juntos
+166,201,1.0,Vamos juntos,Vamos juntos
+166,527,1.0,Vamos juntos,Vamos juntos
+168,184,1.0,Vamos juntos,Vamos juntos
+168,199,1.0,Vamos juntos,Vamos juntos
+168,201,1.0,Vamos juntos,Vamos juntos
+168,527,1.0,Vamos juntos,Vamos juntos
+170,172,1.0,"Muito Obrigado, Champ","Muito Obrigado, Champ"
+170,174,1.0,"Muito Obrigado, Champ","Muito obrigado, Champ!"
+170,176,1.0,"Muito Obrigado, Champ",Muito obrigado Champ
+170,203,1.0,"Muito Obrigado, Champ","Muito Obrigado, Champ"
+171,665,1.0,Parabéns.,Parabéns🎉
+171,735,1.0,Parabéns.,Parabéns
+172,174,1.0,"Muito Obrigado, Champ","Muito obrigado, Champ!"
+172,176,1.0,"Muito Obrigado, Champ",Muito obrigado Champ
+172,203,1.0,"Muito Obrigado, Champ","Muito Obrigado, Champ"
+174,176,1.0,"Muito obrigado, Champ!",Muito obrigado Champ
+174,203,1.0,"Muito obrigado, Champ!","Muito Obrigado, Champ"
+176,203,1.0,Muito obrigado Champ,"Muito Obrigado, Champ"
+178,386,1.0,Obrigado ✌🏾,Obrigado
+178,701,1.0,Obrigado ✌🏾,Obrigado.
+178,784,1.0,Obrigado ✌🏾,Obrigado
+178,821,1.0,Obrigado ✌🏾,Obrigado
+178,829,1.0,Obrigado ✌🏾,obrigado!
+178,834,1.0,Obrigado ✌🏾,Obrigado
+178,942,1.0,Obrigado ✌🏾,@yurimateus6581 Obrigado
+180,181,1.0,"Assiste ao episódio, por favor! O que lhe leva a dizer isto? Teve acesso aos relatórios financeiros da empresa?","Assiste ao episódio, por favor! O que lhe leva a dizer isto? Teve acesso aos relatórios financeiros da empresa?"
+184,199,1.0,Vamos juntos,Vamos juntos
+184,201,1.0,Vamos juntos,Vamos juntos
+184,527,1.0,Vamos juntos,Vamos juntos
+185,331,1.0,Amazing!!,Simply amazing
+197,207,1.0,Muito Obrigado,muito obrigado!
+197,211,1.0,Muito Obrigado,muito obrigado!
+197,779,1.0,Muito Obrigado,Muito obrigado!!
+197,802,1.0,Muito Obrigado,Muito obrigado
+197,809,1.0,Muito Obrigado,Muito obrigado
+197,815,1.0,Muito Obrigado,Muito obrigado!
+197,817,1.0,Muito Obrigado,Muito obrigado
+197,819,1.0,Muito Obrigado,Muito obrigado
+197,832,1.0,Muito Obrigado,Muito obrigado
+197,847,1.0,Muito Obrigado,Muito obrigado
+197,849,1.0,Muito Obrigado,Muito obrigado
+197,855,1.0,Muito Obrigado,Muito obrigado
+197,857,1.0,Muito Obrigado,Muito obrigado
+197,859,1.0,Muito Obrigado,Muito obrigado
+197,874,1.0,Muito Obrigado,Muito obrigado
+197,889,1.0,Muito Obrigado,Muito obrigado
+197,893,1.0,Muito Obrigado,Muito obrigado!
+197,897,1.0,Muito Obrigado,Muito obrigado
+199,201,1.0,Vamos juntos,Vamos juntos
+199,527,1.0,Vamos juntos,Vamos juntos
+201,527,1.0,Vamos juntos,Vamos juntos
+207,211,1.0,muito obrigado!,muito obrigado!
+207,779,1.0,muito obrigado!,Muito obrigado!!
+207,802,1.0,muito obrigado!,Muito obrigado
+207,809,1.0,muito obrigado!,Muito obrigado
+207,815,1.0,muito obrigado!,Muito obrigado!
+207,817,1.0,muito obrigado!,Muito obrigado
+207,819,1.0,muito obrigado!,Muito obrigado
+207,832,1.0,muito obrigado!,Muito obrigado
+207,847,1.0,muito obrigado!,Muito obrigado
+207,849,1.0,muito obrigado!,Muito obrigado
+207,855,1.0,muito obrigado!,Muito obrigado
+207,857,1.0,muito obrigado!,Muito obrigado
+207,859,1.0,muito obrigado!,Muito obrigado
+207,874,1.0,muito obrigado!,Muito obrigado
+207,889,1.0,muito obrigado!,Muito obrigado
+207,893,1.0,muito obrigado!,Muito obrigado!
+207,897,1.0,muito obrigado!,Muito obrigado
+211,779,1.0,muito obrigado!,Muito obrigado!!
+211,802,1.0,muito obrigado!,Muito obrigado
+211,809,1.0,muito obrigado!,Muito obrigado
+211,815,1.0,muito obrigado!,Muito obrigado!
+211,817,1.0,muito obrigado!,Muito obrigado
+211,819,1.0,muito obrigado!,Muito obrigado
+211,832,1.0,muito obrigado!,Muito obrigado
+211,847,1.0,muito obrigado!,Muito obrigado
+211,849,1.0,muito obrigado!,Muito obrigado
+211,855,1.0,muito obrigado!,Muito obrigado
+211,857,1.0,muito obrigado!,Muito obrigado
+211,859,1.0,muito obrigado!,Muito obrigado
+211,874,1.0,muito obrigado!,Muito obrigado
+211,889,1.0,muito obrigado!,Muito obrigado
+211,893,1.0,muito obrigado!,Muito obrigado!
+211,897,1.0,muito obrigado!,Muito obrigado
+234,236,1.0,São  os langas,🇨🇩🇨🇩🇨🇩🦎🦎🦎🦎🦎são  os langas
+245,280,0.925,Meus pêsames a família enlutada,Pêsames a família enlutada!
+305,317,1.0,"Yeah, that's it.","Yeah, that's  it..."
+309,311,1.0,Thanks a bunch,Thanks teacher
+309,990,1.0,Thanks a bunch,Thanks
+311,990,1.0,Thanks teacher,Thanks
+313,314,1.0,Fantastic,Fantastic indeed!
+313,408,1.0,Fantastic,Fantastic
+314,408,1.0,Fantastic indeed!,Fantastic
+351,452,1.0,Eu quero,Eu quero
+351,745,1.0,Eu quero,Eu quero
+352,361,0.912,Como faço isso?,Como faço
+361,982,0.8842,Como faço,Preciso como faço?
+366,367,1.0,Olá,Olá
+370,508,1.0,Como?,E como aderir ?
+371,860,1.0,Muito bom ☺️,Muito bom aspecto o hamburguer 👌
+371,884,1.0,Muito bom ☺️,Muito bom
+380,381,1.0,"boa noite cota Euclides eu sou o Mateus tenho 17 anos de idade e sou herdeiro o meu pai faleceu no ano passado e nos deixou com muita coisa (armazens, terrenos, carro e uma lavra, tbm um deposito de gás) preciso da tua ajuda cota sou  criança cota não sei como fazer....
+por favor me responde só cota🙏🙏🙏","boa noite cota Euclides eu sou o Mateus tenho 17 anos de idade e sou herdeiro o meu pai faleceu no ano passado e nos deixou com muita coisa (armazens, terrenos, carro e uma lavra, tbm um deposito de gás) preciso da tua ajuda cota sou  criança cota não sei como fazer....
+por favor me responde só cota🙏🙏🙏"
+386,701,1.0,Obrigado,Obrigado.
+386,784,1.0,Obrigado,Obrigado
+386,821,1.0,Obrigado,Obrigado
+386,829,1.0,Obrigado,obrigado!
+386,834,1.0,Obrigado,Obrigado
+386,942,1.0,Obrigado,@yurimateus6581 Obrigado
+427,428,1.0,"Gostaria muito de aprender como ganhar dinheiro meu mano , gostei o vídeo 🙏🙏","Gostaria muito de aprender como ganhar dinheiro meu mano , gostei o vídeo 🙏🙏"
+438,455,0.8832,Podes partilhar o exemplar ?,Podes partilhar
+439,441,0.8646,"Ola
+Poderias me passar pfv?","Olá, poderias me passar?"
+440,453,0.9269,Podes me passar o exemplar por favor?,Podes me passar por favor!
+447,723,1.0,Preciso brother,Preciso
+452,745,1.0,Eu quero,Eu quero
+461,737,1.0,Super explicado,Super 🎉🎉❤️
+500,999,1.0,oi,Oi
+523,577,0.8532,Sim sim! De certeza,Sim
+563,568,1.0,Yango,Txonado yango man
+563,579,1.0,Yango,Yango ganhou 😅😅😅
+563,672,1.0,Yango,Yango 🔥💯
+568,579,1.0,Txonado yango man,Yango ganhou 😅😅😅
+568,672,1.0,Txonado yango man,Yango 🔥💯
+579,672,1.0,Yango ganhou 😅😅😅,Yango 🔥💯
+583,606,1.0,Os melhores do mundo 😂❤,Os melhores do mundo 😅😅
+648,649,1.0,Proximo vlog é quando,Proximo vlog é quando
+665,735,1.0,Parabéns🎉,Parabéns
+670,692,1.0,Top,Top
+670,935,1.0,Top,Top.
+692,935,1.0,Top,Top.
+693,697,0.9002,Obrigado pelo comentário ! ☺️,Obrigado pelo comentário amigo Diangienda.
+693,716,1.0,Obrigado pelo comentário ! ☺️,Obrigado pelo comentário ! ☺️
+693,718,1.0,Obrigado pelo comentário ! ☺️,Obrigado pelo comentário ! ☺️
+693,720,1.0,Obrigado pelo comentário ! ☺️,Benilson! Obrigado pelo comentário!
+693,736,1.0,Obrigado pelo comentário ! ☺️,Obrigado pelo comentário.
+697,716,0.9002,Obrigado pelo comentário amigo Diangienda.,Obrigado pelo comentário ! ☺️
+697,718,0.9002,Obrigado pelo comentário amigo Diangienda.,Obrigado pelo comentário ! ☺️
+697,720,0.9002,Obrigado pelo comentário amigo Diangienda.,Benilson! Obrigado pelo comentário!
+697,736,0.9002,Obrigado pelo comentário amigo Diangienda.,Obrigado pelo comentário.
+699,703,0.8787,Olá Amigo Leonardo! Obrigado pelo comentário. Seguimos juntos.,"Olá Amigo, obrigadp pelo comentário!!"
+701,784,1.0,Obrigado.,Obrigado
+701,821,1.0,Obrigado.,Obrigado
+701,829,1.0,Obrigado.,obrigado!
+701,834,1.0,Obrigado.,Obrigado
+701,942,1.0,Obrigado.,@yurimateus6581 Obrigado
+705,707,1.0,"Olá Amiga, muito obrigado pela audiência e o comentário!! Um Abraço 😁😁","Olá Amiga, muito obrigado pela audiência e o comentário!! Um Abraço 😁😁"
+716,718,1.0,Obrigado pelo comentário ! ☺️,Obrigado pelo comentário ! ☺️
+716,720,1.0,Obrigado pelo comentário ! ☺️,Benilson! Obrigado pelo comentário!
+716,736,1.0,Obrigado pelo comentário ! ☺️,Obrigado pelo comentário.
+718,720,1.0,Obrigado pelo comentário ! ☺️,Benilson! Obrigado pelo comentário!
+718,736,1.0,Obrigado pelo comentário ! ☺️,Obrigado pelo comentário.
+720,736,1.0,Benilson! Obrigado pelo comentário!,Obrigado pelo comentário.
+724,726,1.0,Obrigado pelo comentario !,Obrigado pelo comentario !
+724,732,0.9132,Obrigado pelo comentario !,Obrigado pelo comentario grande Venceslau !
+726,732,0.9132,Obrigado pelo comentario !,Obrigado pelo comentario grande Venceslau !
+779,802,1.0,Muito obrigado!!,Muito obrigado
+779,809,1.0,Muito obrigado!!,Muito obrigado
+779,815,1.0,Muito obrigado!!,Muito obrigado!
+779,817,1.0,Muito obrigado!!,Muito obrigado
+779,819,1.0,Muito obrigado!!,Muito obrigado
+779,832,1.0,Muito obrigado!!,Muito obrigado
+779,847,1.0,Muito obrigado!!,Muito obrigado
+779,849,1.0,Muito obrigado!!,Muito obrigado
+779,855,1.0,Muito obrigado!!,Muito obrigado
+779,857,1.0,Muito obrigado!!,Muito obrigado
+779,859,1.0,Muito obrigado!!,Muito obrigado
+779,874,1.0,Muito obrigado!!,Muito obrigado
+779,889,1.0,Muito obrigado!!,Muito obrigado
+779,893,1.0,Muito obrigado!!,Muito obrigado!
+779,897,1.0,Muito obrigado!!,Muito obrigado
+784,821,1.0,Obrigado,Obrigado
+784,829,1.0,Obrigado,obrigado!
+784,834,1.0,Obrigado,Obrigado
+784,942,1.0,Obrigado,@yurimateus6581 Obrigado
+794,825,1.0,Realmente,Realmente
+794,882,1.0,Realmente,Realmente
+802,809,1.0,Muito obrigado,Muito obrigado
+802,815,1.0,Muito obrigado,Muito obrigado!
+802,817,1.0,Muito obrigado,Muito obrigado
+802,819,1.0,Muito obrigado,Muito obrigado
+802,832,1.0,Muito obrigado,Muito obrigado
+802,847,1.0,Muito obrigado,Muito obrigado
+802,849,1.0,Muito obrigado,Muito obrigado
+802,855,1.0,Muito obrigado,Muito obrigado
+802,857,1.0,Muito obrigado,Muito obrigado
+802,859,1.0,Muito obrigado,Muito obrigado
+802,874,1.0,Muito obrigado,Muito obrigado
+802,889,1.0,Muito obrigado,Muito obrigado
+802,893,1.0,Muito obrigado,Muito obrigado!
+802,897,1.0,Muito obrigado,Muito obrigado
+806,903,0.9156,Muito obrigado meu irmão.,Obrigado meu irmão
+809,815,1.0,Muito obrigado,Muito obrigado!
+809,817,1.0,Muito obrigado,Muito obrigado
+809,819,1.0,Muito obrigado,Muito obrigado
+809,832,1.0,Muito obrigado,Muito obrigado
+809,847,1.0,Muito obrigado,Muito obrigado
+809,849,1.0,Muito obrigado,Muito obrigado
+809,855,1.0,Muito obrigado,Muito obrigado
+809,857,1.0,Muito obrigado,Muito obrigado
+809,859,1.0,Muito obrigado,Muito obrigado
+809,874,1.0,Muito obrigado,Muito obrigado
+809,889,1.0,Muito obrigado,Muito obrigado
+809,893,1.0,Muito obrigado,Muito obrigado!
+809,897,1.0,Muito obrigado,Muito obrigado
+815,817,1.0,Muito obrigado!,Muito obrigado
+815,819,1.0,Muito obrigado!,Muito obrigado
+815,832,1.0,Muito obrigado!,Muito obrigado
+815,847,1.0,Muito obrigado!,Muito obrigado
+815,849,1.0,Muito obrigado!,Muito obrigado
+815,855,1.0,Muito obrigado!,Muito obrigado
+815,857,1.0,Muito obrigado!,Muito obrigado
+815,859,1.0,Muito obrigado!,Muito obrigado
+815,874,1.0,Muito obrigado!,Muito obrigado
+815,889,1.0,Muito obrigado!,Muito obrigado
+815,893,1.0,Muito obrigado!,Muito obrigado!
+815,897,1.0,Muito obrigado!,Muito obrigado
+817,819,1.0,Muito obrigado,Muito obrigado
+817,832,1.0,Muito obrigado,Muito obrigado
+817,847,1.0,Muito obrigado,Muito obrigado
+817,849,1.0,Muito obrigado,Muito obrigado
+817,855,1.0,Muito obrigado,Muito obrigado
+817,857,1.0,Muito obrigado,Muito obrigado
+817,859,1.0,Muito obrigado,Muito obrigado
+817,874,1.0,Muito obrigado,Muito obrigado
+817,889,1.0,Muito obrigado,Muito obrigado
+817,893,1.0,Muito obrigado,Muito obrigado!
+817,897,1.0,Muito obrigado,Muito obrigado
+819,832,1.0,Muito obrigado,Muito obrigado
+819,847,1.0,Muito obrigado,Muito obrigado
+819,849,1.0,Muito obrigado,Muito obrigado
+819,855,1.0,Muito obrigado,Muito obrigado
+819,857,1.0,Muito obrigado,Muito obrigado
+819,859,1.0,Muito obrigado,Muito obrigado
+819,874,1.0,Muito obrigado,Muito obrigado
+819,889,1.0,Muito obrigado,Muito obrigado
+819,893,1.0,Muito obrigado,Muito obrigado!
+819,897,1.0,Muito obrigado,Muito obrigado
+821,829,1.0,Obrigado,obrigado!
+821,834,1.0,Obrigado,Obrigado
+821,942,1.0,Obrigado,@yurimateus6581 Obrigado
+825,882,1.0,Realmente,Realmente
+829,834,1.0,obrigado!,Obrigado
+829,942,1.0,obrigado!,@yurimateus6581 Obrigado
+832,847,1.0,Muito obrigado,Muito obrigado
+832,849,1.0,Muito obrigado,Muito obrigado
+832,855,1.0,Muito obrigado,Muito obrigado
+832,857,1.0,Muito obrigado,Muito obrigado
+832,859,1.0,Muito obrigado,Muito obrigado
+832,874,1.0,Muito obrigado,Muito obrigado
+832,889,1.0,Muito obrigado,Muito obrigado
+832,893,1.0,Muito obrigado,Muito obrigado!
+832,897,1.0,Muito obrigado,Muito obrigado
+834,942,1.0,Obrigado,@yurimateus6581 Obrigado
+842,843,0.8803,"Hello my new friend, how are you🤝","My friend, I'm fine, and how are you?"
+847,849,1.0,Muito obrigado,Muito obrigado
+847,855,1.0,Muito obrigado,Muito obrigado
+847,857,1.0,Muito obrigado,Muito obrigado
+847,859,1.0,Muito obrigado,Muito obrigado
+847,874,1.0,Muito obrigado,Muito obrigado
+847,889,1.0,Muito obrigado,Muito obrigado
+847,893,1.0,Muito obrigado,Muito obrigado!
+847,897,1.0,Muito obrigado,Muito obrigado
+849,855,1.0,Muito obrigado,Muito obrigado
+849,857,1.0,Muito obrigado,Muito obrigado
+849,859,1.0,Muito obrigado,Muito obrigado
+849,874,1.0,Muito obrigado,Muito obrigado
+849,889,1.0,Muito obrigado,Muito obrigado
+849,893,1.0,Muito obrigado,Muito obrigado!
+849,897,1.0,Muito obrigado,Muito obrigado
+851,891,1.0,Forte abraço!!,Forte abraço!
+855,857,1.0,Muito obrigado,Muito obrigado
+855,859,1.0,Muito obrigado,Muito obrigado
+855,874,1.0,Muito obrigado,Muito obrigado
+855,889,1.0,Muito obrigado,Muito obrigado
+855,893,1.0,Muito obrigado,Muito obrigado!
+855,897,1.0,Muito obrigado,Muito obrigado
+857,859,1.0,Muito obrigado,Muito obrigado
+857,874,1.0,Muito obrigado,Muito obrigado
+857,889,1.0,Muito obrigado,Muito obrigado
+857,893,1.0,Muito obrigado,Muito obrigado!
+857,897,1.0,Muito obrigado,Muito obrigado
+859,874,1.0,Muito obrigado,Muito obrigado
+859,889,1.0,Muito obrigado,Muito obrigado
+859,893,1.0,Muito obrigado,Muito obrigado!
+859,897,1.0,Muito obrigado,Muito obrigado
+860,884,1.0,Muito bom aspecto o hamburguer 👌,Muito bom
+874,889,1.0,Muito obrigado,Muito obrigado
+874,893,1.0,Muito obrigado,Muito obrigado!
+874,897,1.0,Muito obrigado,Muito obrigado
+889,893,1.0,Muito obrigado,Muito obrigado!
+889,897,1.0,Muito obrigado,Muito obrigado
+893,897,1.0,Muito obrigado!,Muito obrigado
+997,998,1.0,Manda teu WhatsApp,Manda teu WhatsApp

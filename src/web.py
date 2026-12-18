@@ -36,14 +36,9 @@ def obter_html(url: str, *, timeout: int = DEFAULT_TIMEOUT, pausa: float = 1.0) 
 
 
 def extrair_conteudo(html: str, url: str) -> dict[str, Any]:
-    """Extrai título, data, texto principal e URL de uma página HTML.
-
-    Usa trafilatura para o texto principal; BeautifulSoup como complemento
-    para o título e metadados.
-    """
+    """Extrai título, data, texto principal e URL."""
     soup = BeautifulSoup(html, "lxml")
 
-    # Título: <h1> ou <title> ou meta og:title
     titulo = None
     h1 = soup.find("h1")
     if h1 and h1.get_text(strip=True):
@@ -54,7 +49,6 @@ def extrair_conteudo(html: str, url: str) -> dict[str, Any]:
     if not titulo and og and og.get("content"):
         titulo = og["content"].strip()
 
-    # Data: trafilatura metadata, depois meta tags comuns
     data = None
     meta = trafilatura.extract_metadata(html, default_url=url)
     if meta and getattr(meta, "date", None):
@@ -71,7 +65,6 @@ def extrair_conteudo(html: str, url: str) -> dict[str, Any]:
         if t and (t.get("datetime") or t.get_text(strip=True)):
             data = (t.get("datetime") or t.get_text(strip=True)).strip()
 
-    # Texto principal via trafilatura
     texto = trafilatura.extract(
         html,
         url=url,
@@ -102,7 +95,6 @@ def extrair_tabelas(html: str) -> list[pd.DataFrame]:
 def guardar_html(html: str, url: str, pasta: Path) -> Path:
     """Guarda o HTML bruto num ficheiro, nome derivado da URL."""
     pasta.mkdir(parents=True, exist_ok=True)
-    # nome seguro baseado na URL
     import re, hashlib
     slug = re.sub(r"[^a-zA-Z0-9]+", "_", url).strip("_")[:80]
     h = hashlib.sha1(url.encode("utf-8")).hexdigest()[:8]

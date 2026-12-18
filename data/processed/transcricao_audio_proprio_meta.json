@@ -1,0 +1,29 @@
+{
+  "source": "audio_transcript",
+  "is_leitura_roteiro": true,
+  "arquivo_audio": "C:\\Users\\User\\Downloads\\tp02-dm\\TP04\\data\\raw\\audio_proprio_16k.wav",
+  "metodo": "faster-whisper",
+  "modelo": "systran/faster-whisper-small",
+  "parametros": {
+    "device": "cpu",
+    "compute_type": "int8",
+    "language": "pt",
+    "vad_filter": true,
+    "beam_size": 5
+  },
+  "idioma_detectado": "pt",
+  "probabilidade_idioma": 1,
+  "n_segmentos": 29,
+  "duracao_total_segundos": 244.63,
+  "soma_duracoes_segundos": 243.91,
+  "fim_ultimo_segmento": 244.63,
+  "duracao_audio_segundos": 244.63,
+  "segmentos_limitados": 1,
+  "segmentos_fim_apos_audio": 2,
+  "duracao_aac_ffprobe_segundos": 244.63,
+  "tempo_transcricao_segundos": 139.51,
+  "fator_tempo_real": 0.57,
+  "versoes": {
+    "faster_whisper": "1.2.1"
+  }
+}

@@ -21,7 +21,6 @@ def carregar_chave_api(env_path: str | Path | None = None) -> str:
     if env_path is not None:
         load_dotenv(dotenv_path=env_path, override=False)
     else:
-        # procura .env a partir da raiz do projecto/cwd
         load_dotenv(override=False)
     chave = os.getenv("YOUTUBE_API_KEY", "").strip()
     if not chave:
@@ -85,16 +84,10 @@ def obter_metadados_videos(youtube, video_ids: list[str]) -> list[dict[str, Any]
     part=snippet,contentDetails,statistics,status (1 unidade por chamada).
     """
     itens: list[dict[str, Any]] = []
-    # remover duplicados preservando ordem
     vistos: set[str] = set()
-    ids_unicos: list[str] = []
-    for vid in video_ids:
-        if vid and vid not in vistos:
-            vistos.add(vid)
-            ids_unicos.append(vid)
 
-    for i in range(0, len(ids_unicos), 50):
-        lote = ids_unicos[i:i + 50]
+    for i in range(0, len(video_ids), 50):
+        lote = video_ids[i:i + 50]
         resp = youtube.videos().list(
             part="snippet,contentDetails,statistics,status",
             id=",".join(lote),
@@ -149,7 +142,7 @@ def extrair_campos_video(item: dict[str, Any], *, consulta_origem: str = "", dat
         "idioma_declarado": snippet.get("defaultAudioLanguage") or snippet.get("defaultLanguage"),
         "descricao": snippet.get("description"),
         "etiquetas": "|".join(snippet.get("tags", [])[:30]) if snippet.get("tags") else "",
-        "app_sugerida": "",  # a preencher por regra/triagem
+        "app_sugerida": "",
         "consulta_origem": consulta_origem,
         "data_da_consulta": data_da_consulta,
     }

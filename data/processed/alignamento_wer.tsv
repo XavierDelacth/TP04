@@ -1,0 +1,103 @@
+tipo	ref	hyp	tempo_hyp
+substituicao	de	transportes	(0.72, 6.88)
+substituicao	heetch	itis	(0.72, 6.88)
+substituicao	espaço	espaços	(0.72, 6.88)
+substituicao	jornalísticos	jornalistas	(9.48, 16.28)
+substituicao	incluídos	incluindo	(9.48, 16.28)
+substituicao	recolha	racolha	(9.48, 16.28)
+substituicao	um	em	(0.72, 6.88)
+substituicao	do	de	(9.48, 16.28)
+substituicao	como	com	(16.28, 22.68)
+substituicao	pedido	petido	(22.68, 29.64)
+substituicao	táxi	taxi	(22.68, 29.64)
+substituicao	quilómetros	km	(29.64, 41.68)
+substituicao	bónus	bônus	(29.64, 41.68)
+substituicao	a	até	(29.64, 41.68)
+substituicao	recai	racaio	(47.32, 56.96)
+substituicao	e	a	(0.72, 6.88)
+substituicao	no	de	(9.48, 16.28)
+substituicao	analisados	analisadas	(71.68, 82.6)
+substituicao	mil	cento	
+substituicao	setenta	sessenta	
+substituicao	deste	desde	(95.16, 110.2)
+substituicao	registos	registros	(95.16, 110.2)
+substituicao	estão	são	(95.16, 110.2)
+substituicao	à	a	(0.72, 6.88)
+substituicao	setenta	e	(0.72, 6.88)
+substituicao	à	a	(0.72, 6.88)
+substituicao	heetch	h	(95.16, 110.2)
+substituicao	táxi	a	(0.72, 6.88)
+substituicao	procuraram	procuram	(113.36, 122.64)
+substituicao	o	os	(113.36, 122.64)
+substituicao	preço	preços	(113.36, 122.64)
+substituicao	o	os	(113.36, 122.64)
+substituicao	custo	custos	(113.36, 122.64)
+substituicao	do	dos	(122.64, 131.24)
+substituicao	motorista	motoristas	(56.96, 67.96)
+substituicao	motorista	motoristas	(56.96, 67.96)
+substituicao	ou	e	(0.72, 6.88)
+substituicao	taxista	taxas	(132.96, 147.96)
+substituicao	que	correspondente	(132.96, 147.96)
+substituicao	cinquenta	quinhentos	
+substituicao	heetch	itx	(173.96, 190.68)
+substituicao	aparece	aparecem	(122.64, 131.24)
+substituicao	de	dos	(122.64, 131.24)
+substituicao	de	em	(0.72, 6.88)
+substituicao	lugares	luas	(203.04, 207.64)
+substituicao	refiro	prefiro	(203.04, 207.64)
+substituicao	de	em	(0.72, 6.88)
+substituicao	onde	para	(29.64, 41.68)
+substituicao	usados	utilizados	(207.64, 216.32)
+substituicao	talatona	a	(0.72, 6.88)
+substituicao	cazenga	kazenga	
+substituicao	maianga	mayanga	(207.64, 216.32)
+substituicao	a	escolhem	(207.64, 216.32)
+substituicao	o	os	(113.36, 122.64)
+substituicao	candongueiro	candongueiros	(216.32, 224.72)
+substituicao	o	taxa	(110.2, 113.36)
+substituicao	pode	podem	(29.64, 41.68)
+substituicao	esta	a	(0.72, 6.88)
+substituicao	representa	apresenta	(230.0, 237.36)
+substituicao	têm	tem	(230.0, 237.36)
+substituicao	heetch	itx	(173.96, 190.68)
+substituicao	setenta	sessenta	
+substituicao	registos	registros	(95.16, 110.2)
+eliminacao	transporte		
+eliminacao	e		
+eliminacao	cinco		
+eliminacao	eles		
+eliminacao	corresponde		
+eliminacao	em		
+eliminacao	luanda		
+eliminacao	ou		
+eliminacao	estes		
+eliminacao	kilamba		
+eliminacao	escolha		
+eliminacao	táxi		
+eliminacao	e		
+eliminacao	heetch		
+eliminacao	é		
+eliminacao	exploratória		
+eliminacao	e		
+eliminacao	não		
+eliminacao	deve		
+eliminacao	ser		
+eliminacao	generalizada		
+insercao		a	(0.72, 6.88)
+insercao		uma	(16.28, 22.68)
+insercao		neste	(95.16, 110.2)
+insercao		caso	(95.16, 110.2)
+insercao		sessenta	
+insercao		taxa	(110.2, 113.36)
+insercao		a	(0.72, 6.88)
+insercao		a	(0.72, 6.88)
+insercao		e	(0.72, 6.88)
+insercao		e	(0.72, 6.88)
+insercao		a	(0.72, 6.88)
+insercao		outros	(147.96, 171.28)
+insercao		a	(0.72, 6.88)
+insercao		a	(0.72, 6.88)
+insercao		luanda	(22.68, 29.64)
+insercao		que	(29.64, 41.68)
+insercao		latona	
+insercao		um	(190.68, 203.04)

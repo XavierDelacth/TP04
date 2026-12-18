@@ -11,10 +11,11 @@ trafilatura
 scikit-learn
 nltk
 spacy
+pt-core-news-sm==3.8.0
 wordcloud
 faster-whisper
-opencv-python
-moviepy
+jiwer
+num2words
 sqlalchemy
 pyarrow
 google-api-python-client

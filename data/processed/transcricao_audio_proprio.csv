@@ -1,0 +1,30 @@
+segmento_id,start_sec,end_sec,text,avg_logprob,no_speech_prob
+2,0.72,6.88," Em Luanda, as aplicações transportes, Yango e Itis passaram a ocupar espaços no debate",-0.2811,0.0968
+3,6.88,9.48, público sobre a mobilidade urbana.,-0.2811,0.0968
+4,9.48,16.28," A partir de dois textos institucionais e jornalistas, incluindo na racolha, observa-se",-0.2811,0.0968
+5,16.28,22.68," em discurso de modernização de serviço, num deles, a Yango, é apresentada com uma",-0.2811,0.0968
+6,22.68,29.64," plataforma de petido de taxi por aplicação, com operação local em Luanda e referência",-0.2811,0.0968
+7,29.64,41.68," a uma tarifa mínima de 560 quanzas para 5 km, além de bônus que podem chegar até 100 mil",-0.3047,0.0212
+8,41.68,47.32," quanzas, quando o motorista completa 120 corridas numa semana.",-0.3047,0.0212
+9,47.32,56.96," No outro texto, o Foco Racaio sobre o modelo de negócio descrito como uma relação entre",-0.3047,0.0212
+10,56.96,67.96," plataformas, empresas de frota e motoristas, com comissões que variam entre 11% a 20% e com",-0.2015,0.4359
+11,67.96,71.68, desafios de informalidade e precariedade de trabalho.,-0.2015,0.4359
+12,71.68,82.6, Do lado das experiências relatadas por utilizadores no YouTube foram analisadas 106,-0.2015,0.4359
+13,82.6,95.16," comentários e respostas, sendo 666 comentários de topo e 330 respostas.",-0.3208,0.7495
+14,95.16,110.2," Desde total, neste caso, 692 registros são ligados a Yango e 67 a H e 237 a vídeos",-0.3208,0.7495
+15,110.2,113.36, de contexto sobre a taxa em Luanda.,-0.2707,0.73
+16,113.36,122.64," Entre os temas que se procuram a medir estão os preços e os custos em quanzas, a segurança,",-0.2707,0.73
+17,122.64,131.24," a demora ou a espera e as condições de trabalho dos motoristas, mas todos aparecem em poucos",-0.2707,0.73
+18,131.24,132.96, comentários.,-0.2707,0.73
+19,132.96,147.96," Nas menções medidas, 45 comentários falam de motoristas e taxas e o correspondente a 4,47%.",-0.3147,0.3346
+20,147.96,171.28," 29 mencionam quanzas ou preço e com 2,88%, 15 mencionam a segurança com 1,49% e outros 3 mencionam",-0.2751,0.386
+21,171.28,173.96," a demora ou a espera com 0,30%.",-0.2751,0.386
+22,173.96,190.68," A palavra Yango surge em 503 comentários enquanto Itx aparecem 13, Luanda e Angola surgem em 65.",-0.3441,0.6733
+23,190.68,203.04," Ao todo, 180 comentários ou 17,89% mencionam pelo menos um destes termos.",-0.3441,0.6733
+24,203.04,207.64," Para testar o reconhecimento dos nomes em luas, prefiro algumas zonas em Luanda para serviços",-0.3462,0.6824
+25,207.64,216.32," que podem ser utilizados, a Latona, Viana, Kazenga, Benfica e Mayanga escolhem entre a aplicação,",-0.3462,0.6824
+26,216.32,224.72," os candongueiros e taxa normal podem depender do preço, do tempo, de espera e da confiança,",-0.3462,0.6824
+27,224.72,230.0, mas a recolha não permite medir essas escolhas.,-0.3462,0.6824
+28,230.0,237.36," Esta síntese tem limitações, quem comenta no Youtube não apresenta todos os passageiros",-0.2767,0.8857
+29,237.36,243.32, e motoristas e alguns conteúdos tem um tom institucional ou promocional.,-0.2767,0.8857
+30,243.32,244.63," A presença da Itx é pequena com apenas 67 registros, por isso a comparação entre Yango",-0.2767,0.8857

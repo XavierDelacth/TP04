@@ -1,0 +1,14 @@
+campo,descricao
+record_id,Identificador interno único do registo integrado.
+source,"Fonte: web, youtube_comment ou audio_transcript."
+record_type,"Tipo: institutional_text, comment, reply ou transcript_segment."
+source_id,"URL, comment_id ou identificador do segmento."
+date,"Data original, quando disponível."
+text,Texto original ou transcrição.
+text_normalized,Texto normalizado usado em análises anteriores.
+text_raw,Cópia do texto original preservada pelo Exercício 7.
+text_clean,Texto normalizado pelo Exercício 7.
+app,"Yango, Heetch, ambas ou contexto."
+location,Localização inferida ou não explícita.
+is_reply,Indica se o comentário é uma resposta.
+is_leitura_roteiro,True apenas no áudio próprio lido de roteiro.

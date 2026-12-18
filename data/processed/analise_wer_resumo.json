@@ -1,0 +1,648 @@
+{
+  "unificacao_kwanzas": "quanzas/quanza/kwanza/kwanzas -> kwanzas (aplicado: SIM)",
+  "metricas": {
+    "com_unificacao": {
+      "wer": 0.22799097065462753,
+      "mer": 0.22004357298474944,
+      "wil": 0.34247896572953007,
+      "cer": 0.10450038138825324
+    },
+    "sem_unificacao": {
+      "wer": 0.23702031602708803,
+      "mer": 0.22875816993464052,
+      "wil": 0.3570900882413298,
+      "cer": 0.10755148741418764
+    }
+  },
+  "per_para_wer": {
+    "com_unificacao": [
+      0.16911764705882354,
+      0.24875621890547264,
+      0.6071428571428571,
+      0.4
+    ],
+    "sem_unificacao": [
+      0.18382352941176472,
+      0.25870646766169153,
+      0.6071428571428571,
+      0.4
+    ]
+  },
+  "n_substituicoes": 63,
+  "n_eliminacoes": 21,
+  "n_insercoes": 18,
+  "top_swaps": [
+    {
+      "ref": "o",
+      "hyp": "os",
+      "freq": 3
+    },
+    {
+      "ref": "setenta",
+      "hyp": "sessenta",
+      "freq": 2
+    },
+    {
+      "ref": "registos",
+      "hyp": "registros",
+      "freq": 2
+    },
+    {
+      "ref": "à",
+      "hyp": "a",
+      "freq": 2
+    },
+    {
+      "ref": "motorista",
+      "hyp": "motoristas",
+      "freq": 2
+    },
+    {
+      "ref": "heetch",
+      "hyp": "itx",
+      "freq": 2
+    },
+    {
+      "ref": "de",
+      "hyp": "em",
+      "freq": 2
+    },
+    {
+      "ref": "de",
+      "hyp": "transportes",
+      "freq": 1
+    },
+    {
+      "ref": "heetch",
+      "hyp": "itis",
+      "freq": 1
+    },
+    {
+      "ref": "espaço",
+      "hyp": "espaços",
+      "freq": 1
+    },
+    {
+      "ref": "jornalísticos",
+      "hyp": "jornalistas",
+      "freq": 1
+    },
+    {
+      "ref": "incluídos",
+      "hyp": "incluindo",
+      "freq": 1
+    },
+    {
+      "ref": "recolha",
+      "hyp": "racolha",
+      "freq": 1
+    },
+    {
+      "ref": "um",
+      "hyp": "em",
+      "freq": 1
+    },
+    {
+      "ref": "do",
+      "hyp": "de",
+      "freq": 1
+    },
+    {
+      "ref": "como",
+      "hyp": "com",
+      "freq": 1
+    },
+    {
+      "ref": "pedido",
+      "hyp": "petido",
+      "freq": 1
+    },
+    {
+      "ref": "táxi",
+      "hyp": "taxi",
+      "freq": 1
+    },
+    {
+      "ref": "quilómetros",
+      "hyp": "km",
+      "freq": 1
+    },
+    {
+      "ref": "bónus",
+      "hyp": "bônus",
+      "freq": 1
+    }
+  ],
+  "worst_words": [
+    {
+      "palavra": "a",
+      "n": 14
+    },
+    {
+      "palavra": "e",
+      "n": 8
+    },
+    {
+      "palavra": "de",
+      "n": 6
+    },
+    {
+      "palavra": "heetch",
+      "n": 5
+    },
+    {
+      "palavra": "em",
+      "n": 4
+    },
+    {
+      "palavra": "o",
+      "n": 4
+    },
+    {
+      "palavra": "táxi",
+      "n": 3
+    },
+    {
+      "palavra": "sessenta",
+      "n": 3
+    },
+    {
+      "palavra": "setenta",
+      "n": 3
+    },
+    {
+      "palavra": "os",
+      "n": 3
+    },
+    {
+      "palavra": "luanda",
+      "n": 2
+    },
+    {
+      "palavra": "ou",
+      "n": 2
+    },
+    {
+      "palavra": "taxa",
+      "n": 2
+    },
+    {
+      "palavra": "que",
+      "n": 2
+    },
+    {
+      "palavra": "um",
+      "n": 2
+    }
+  ],
+  "categorias": {
+    "topónimos": {
+      "n_ref": 12,
+      "n_err": 5,
+      "taxa": 41.67
+    },
+    "marcas": {
+      "n_ref": 12,
+      "n_err": 5,
+      "taxa": 41.67
+    },
+    "valores em kwanzas": {
+      "n_ref": 9,
+      "n_err": 2,
+      "taxa": 22.22
+    },
+    "termos locais": {
+      "n_ref": 5,
+      "n_err": 4,
+      "taxa": 80.0
+    }
+  },
+  "categorias_sem_unificacao": {
+    "topónimos": {
+      "n_ref": 12,
+      "n_err": 5,
+      "taxa": 41.67
+    },
+    "marcas": {
+      "n_ref": 12,
+      "n_err": 5,
+      "taxa": 41.67
+    },
+    "valores em kwanzas": {
+      "n_ref": 9,
+      "n_err": 6,
+      "taxa": 66.67
+    },
+    "termos locais": {
+      "n_ref": 5,
+      "n_err": 4,
+      "taxa": 80.0
+    }
+  },
+  "exemplos_categorias": {
+    "topónimos": [
+      [
+        "talatona",
+        "a"
+      ],
+      [
+        "cazenga",
+        "kazenga"
+      ],
+      [
+        "maianga",
+        "mayanga"
+      ]
+    ],
+    "marcas": [
+      [
+        "heetch",
+        "itis"
+      ],
+      [
+        "heetch",
+        "h"
+      ],
+      [
+        "heetch",
+        "itx"
+      ]
+    ],
+    "valores em kwanzas": [
+      [
+        "quilómetros",
+        "km"
+      ],
+      [
+        "preço",
+        "preços"
+      ]
+    ],
+    "termos locais": [
+      [
+        "táxi",
+        "taxi"
+      ],
+      [
+        "táxi",
+        "a"
+      ],
+      [
+        "candongueiro",
+        "candongueiros"
+      ]
+    ]
+  },
+  "numeros": [
+    {
+      "ref": "dois",
+      "hip": "560",
+      "valor_ref": 2,
+      "valor_hyp": 560,
+      "tempo_hyp": [
+        29.64,
+        41.68
+      ],
+      "mesmo": false
+    },
+    {
+      "ref": "quinhentos e sessenta",
+      "hip": "5",
+      "valor_ref": 560,
+      "valor_hyp": 5,
+      "tempo_hyp": [
+        29.64,
+        41.68
+      ],
+      "mesmo": false
+    },
+    {
+      "ref": "cinco",
+      "hip": "100",
+      "valor_ref": 5,
+      "valor_hyp": 100,
+      "tempo_hyp": [
+        29.64,
+        41.68
+      ],
+      "mesmo": false
+    },
+    {
+      "ref": "cem mil",
+      "hip": "120",
+      "valor_ref": 100000.0,
+      "valor_hyp": 120,
+      "tempo_hyp": [
+        41.68,
+        47.32
+      ],
+      "mesmo": false
+    },
+    {
+      "ref": "onze por cento",
+      "hip": "11%",
+      "valor_ref": 11.0,
+      "valor_hyp": 11,
+      "tempo_hyp": [
+        56.96,
+        67.96
+      ],
+      "mesmo": true
+    },
+    {
+      "ref": "vinte e cinco por cento",
+      "hip": "20%",
+      "valor_ref": 25.0,
+      "valor_hyp": 20,
+      "tempo_hyp": [
+        56.96,
+        67.96
+      ],
+      "mesmo": false
+    },
+    {
+      "ref": "mil e seis",
+      "hip": "106",
+      "valor_ref": 1006.0,
+      "valor_hyp": 106,
+      "tempo_hyp": [
+        71.68,
+        82.6
+      ],
+      "mesmo": false
+    },
+    {
+      "ref": "seiscentos e setenta e seis",
+      "hip": "666",
+      "valor_ref": 666,
+      "valor_hyp": 666,
+      "tempo_hyp": [
+        82.6,
+        95.16
+      ],
+      "mesmo": true
+    },
+    {
+      "ref": "trezentos e trinta",
+      "hip": "330",
+      "valor_ref": 330,
+      "valor_hyp": 330,
+      "tempo_hyp": [
+        82.6,
+        95.16
+      ],
+      "mesmo": true
+    },
+    {
+      "ref": "seiscentos e noventa e dois",
+      "hip": "692",
+      "valor_ref": 672,
+      "valor_hyp": 692,
+      "tempo_hyp": [
+        95.16,
+        110.2
+      ],
+      "mesmo": false
+    },
+    {
+      "ref": "setenta e sete",
+      "hip": "67",
+      "valor_ref": 77,
+      "valor_hyp": 67,
+      "tempo_hyp": [
+        95.16,
+        110.2
+      ],
+      "mesmo": false
+    },
+    {
+      "ref": "duzentos e trinta e sete",
+      "hip": "237",
+      "valor_ref": 237,
+      "valor_hyp": 237,
+      "tempo_hyp": [
+        95.16,
+        110.2
+      ],
+      "mesmo": true
+    },
+    {
+      "ref": "quarenta e cinco",
+      "hip": "45",
+      "valor_ref": 45,
+      "valor_hyp": 45,
+      "tempo_hyp": [
+        132.96,
+        147.96
+      ],
+      "mesmo": true
+    },
+    {
+      "ref": "quatro vírgula quarenta e sete",
+      "hip": "4,47%",
+      "valor_ref": 447.0,
+      "valor_hyp": 4.47,
+      "tempo_hyp": [
+        132.96,
+        147.96
+      ],
+      "mesmo": false
+    },
+    {
+      "ref": "vinte e nove",
+      "hip": "29",
+      "valor_ref": 29,
+      "valor_hyp": 29,
+      "tempo_hyp": [
+        147.96,
+        171.28
+      ],
+      "mesmo": true
+    },
+    {
+      "ref": "dois vírgula oitenta e oito",
+      "hip": "2,88%",
+      "valor_ref": 2.88,
+      "valor_hyp": 2.88,
+      "tempo_hyp": [
+        147.96,
+        171.28
+      ],
+      "mesmo": true
+    },
+    {
+      "ref": "quinze",
+      "hip": "15",
+      "valor_ref": 15,
+      "valor_hyp": 15,
+      "tempo_hyp": [
+        147.96,
+        171.28
+      ],
+      "mesmo": true
+    },
+    {
+      "ref": "um vírgula quarenta e nove",
+      "hip": "1,49%",
+      "valor_ref": 149.0,
+      "valor_hyp": 1.49,
+      "tempo_hyp": [
+        147.96,
+        171.28
+      ],
+      "mesmo": false
+    },
+    {
+      "ref": "três",
+      "hip": "3",
+      "valor_ref": 3,
+      "valor_hyp": 3,
+      "tempo_hyp": [
+        147.96,
+        171.28
+      ],
+      "mesmo": true
+    },
+    {
+      "ref": "zero vírgula trinta",
+      "hip": "0,30%",
+      "valor_ref": 30.0,
+      "valor_hyp": 0.3,
+      "tempo_hyp": [
+        171.28,
+        173.96
+      ],
+      "mesmo": false
+    },
+    {
+      "ref": "cinquenta e três",
+      "hip": "503",
+      "valor_ref": 53,
+      "valor_hyp": 503,
+      "tempo_hyp": [
+        173.96,
+        190.68
+      ],
+      "mesmo": false
+    },
+    {
+      "ref": "treze",
+      "hip": "13",
+      "valor_ref": 13,
+      "valor_hyp": 13,
+      "tempo_hyp": [
+        173.96,
+        190.68
+      ],
+      "mesmo": true
+    },
+    {
+      "ref": "sessenta e cinco",
+      "hip": "65",
+      "valor_ref": 65,
+      "valor_hyp": 65,
+      "tempo_hyp": [
+        173.96,
+        190.68
+      ],
+      "mesmo": true
+    },
+    {
+      "ref": "cento e oitenta",
+      "hip": "180",
+      "valor_ref": 180,
+      "valor_hyp": 180,
+      "tempo_hyp": [
+        190.68,
+        203.04
+      ],
+      "mesmo": true
+    },
+    {
+      "ref": "dezassete vírgula oitenta e nove",
+      "hip": "17,89%",
+      "valor_ref": 17.89,
+      "valor_hyp": 17.89,
+      "tempo_hyp": [
+        190.68,
+        203.04
+      ],
+      "mesmo": true
+    },
+    {
+      "ref": "setenta e sete",
+      "hip": "67",
+      "valor_ref": 77,
+      "valor_hyp": 67,
+      "tempo_hyp": [
+        95.16,
+        110.2
+      ],
+      "mesmo": false
+    }
+  ],
+  "trocas_heetch": [
+    {
+      "ref": "heetch",
+      "hip": "itis",
+      "tempo_hyp": [
+        0.72,
+        6.88
+      ]
+    },
+    {
+      "ref": "heetch",
+      "hip": "h",
+      "tempo_hyp": [
+        95.16,
+        110.2
+      ]
+    },
+    {
+      "ref": "heetch",
+      "hip": "itx",
+      "tempo_hyp": [
+        173.96,
+        190.68
+      ]
+    },
+    {
+      "ref": "heetch",
+      "hip": null,
+      "tempo_hyp": null
+    }
+  ],
+  "trocas_toponimos": [
+    {
+      "termo": "cazenga",
+      "hyp": "kazenga",
+      "tempo_hyp": null
+    },
+    {
+      "termo": "kilamba",
+      "hyp": null,
+      "tempo_hyp": null
+    },
+    {
+      "termo": "luanda",
+      "hyp": null,
+      "tempo_hyp": null
+    },
+    {
+      "termo": "maianga",
+      "hyp": "mayanga",
+      "tempo_hyp": [
+        207.64,
+        216.32
+      ]
+    },
+    {
+      "termo": "talatona",
+      "hyp": "a",
+      "tempo_hyp": [
+        0.72,
+        6.88
+      ]
+    }
+  ]
+}

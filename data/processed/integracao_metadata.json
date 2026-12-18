@@ -1,0 +1,57 @@
+{
+  "n_registos_corpus": 1037,
+  "n_por_source": {
+    "audio_transcript": 29,
+    "web": 2,
+    "youtube_comment": 1006
+  },
+  "n_por_app_fonte": [
+    {
+      "source": "audio_transcript",
+      "app": "contexto",
+      "n_registos": 24
+    },
+    {
+      "source": "audio_transcript",
+      "app": "yango",
+      "n_registos": 5
+    },
+    {
+      "source": "web",
+      "app": "ambas",
+      "n_registos": 1
+    },
+    {
+      "source": "web",
+      "app": "yango",
+      "n_registos": 1
+    },
+    {
+      "source": "youtube_comment",
+      "app": "contexto",
+      "n_registos": 237
+    },
+    {
+      "source": "youtube_comment",
+      "app": "heetch",
+      "n_registos": 77
+    },
+    {
+      "source": "youtube_comment",
+      "app": "yango",
+      "n_registos": 692
+    }
+  ],
+  "audio_proprio_excluido_analise_tematica_modelacao": true,
+  "source_permitidos": [
+    "web",
+    "youtube_comment",
+    "audio_transcript"
+  ],
+  "modalidades_permitidas": [
+    "institutional_text",
+    "comment",
+    "reply",
+    "transcript_segment"
+  ]
+}
